@@ -372,6 +372,18 @@ For system paths, the owner is root:root (or a specialized group, such as ssl-ce
 The full list includes: SSH keys, TLS/SSL certificates, sudoers configurations, crontab, Kerberos, Samba, Kubernetes, VPN, cloud credentials, etc.
 
       </string>
+      <string id="GPUpdateSSHLoginPolicy">Refresh user Group Policy at SSH logon</string>
+      <string id="GPUpdateSSHLoginPolicy_help">This policy determines whether a synchronous user Group Policy refresh is performed when logging in via SSH.
+
+If the parameter is enabled, policy refresh is allowed when an sshd PAM session opens. This is the initial behaviour of a new gpupdate installation.
+
+If the parameter is disabled, the PAM policy-refresh call is skipped for sshd. This can reduce logon time. Refresh at graphical and local console logon is not disabled by this parameter.
+
+If the parameter is not configured, the current local state of control gpupdate-ssh is retained. Removing a previously applied policy does not automatically restore the default value.
+
+Note: This parameter does not deny SSH access, does not undo previously applied policies, and does not disable manual or periodic refresh, PAM environment loading, or cached logon scripts.
+Requires gpupdate 0.16.4 or later and the control parameter management mechanism enabled.
+      </string>
 
       <string id="UserPolicyMode_Merge">Merge</string>
       <string id="UserPolicyMode_Replace">Replace</string>
