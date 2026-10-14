@@ -112,6 +112,23 @@ smb://computername/share/image.png — путь в формате Linux к из�
 
       </string>
 
+      <string id="kde-screenlocker-wallpaper">Фон экрана блокировки</string>
+      <string id="kde-screenlocker-wallpaper_help">Политика позволяет установить фоновое изображение экрана блокировки, указав путь до изображения.
+
+Примеры путей:
+
+/usr/share/wallpapers/image.png — локальный путь к изображению;
+
+smb://computername/share/image.png — путь в формате Linux к изображению в общем каталоге на сервере;
+
+\\computername\share\image.png — путь в формате Windows к изображению в общем каталоге на сервере.
+
+Изменение применяется при следующей активации экрана блокировки.
+
+Опция «Блокировать» необходима для запрета изменений данной настройки пользователем.
+
+      </string>
+
       <string id="kde-graphic-effects">Графические эффекты</string>
       <string id="kde-graphic-effects_help">Политика настраивает включение или отключение графических эффектов при входе в систему.
 
@@ -384,6 +401,12 @@ smb://computername/share/image.png — путь в формате Linux к из�
         <textBox refId="kde-wallpaper_setter">
           <label>Путь к изображению:</label>
         </textBox>
+      </presentation>
+      <presentation id="kde-screenlocker-wallpaper-pr">
+        <textBox refId="kde-screenlocker-wallpaper_setter">
+          <label>Путь к изображению:</label>
+        </textBox>
+        <checkBox refId="kde-screenlocker-wallpaper_blocker">Блокировать</checkBox>
       </presentation>
       <presentation id="kde-colorscheme-pr">
         <textBox refId="kde-colorscheme_setter">

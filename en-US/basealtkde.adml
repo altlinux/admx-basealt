@@ -112,6 +112,23 @@ smb://computername/share/image.png — path in Linux format to the image in the 
 
       </string>
 
+      <string id="kde-screenlocker-wallpaper">Lock screen background</string>
+      <string id="kde-screenlocker-wallpaper_help">This policy allows you to set the lock screen background image by specifying the path to the image.
+
+Example paths:
+
+/usr/share/wallpapers/image.png — local path to the image;
+
+smb://computername/share/image.png — path in Linux format to the image in the shared directory on the server;
+
+\\computername\share\image.png — path in Windows format to the image in the shared directory on the server.
+
+The change takes effect the next time the lock screen is activated.
+
+The "Block" option is necessary to prevent the user from changing this setting.
+
+      </string>
+
       <string id="kde-graphic-effects">Graphic effects</string>
       <string id="kde-graphic-effects_help">The policy configures enabling or disabling graphical effects on login.
 
@@ -384,6 +401,12 @@ The “Block” option is necessary to prevent the user from changing this setti
         <textBox refId="kde-wallpaper_setter">
           <label>Path to image:</label>
         </textBox>
+      </presentation>
+      <presentation id="kde-screenlocker-wallpaper-pr">
+        <textBox refId="kde-screenlocker-wallpaper_setter">
+          <label>Path to image:</label>
+        </textBox>
+        <checkBox refId="kde-screenlocker-wallpaper_blocker">Block</checkBox>
       </presentation>
       <presentation id="kde-colorscheme-pr">
         <textBox refId="kde-colorscheme_setter">

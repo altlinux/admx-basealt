@@ -375,6 +375,24 @@
         <text id="kde-wallpaper_setter" valueName="Image"/>
       </elements>
     </policy>
+  <policy name="kde-screenlocker-wallpaper" class="User" displayName="$(string.kde-screenlocker-wallpaper)"
+    explainText="$(string.kde-screenlocker-wallpaper_help)"
+    presentation="$(presentation.kde-screenlocker-wallpaper-pr)"
+    key="Software\BaseALT\Policies\KDE\kscreenlockerrc\Greeter)(Wallpaper)(org.kde.image)(General">
+    <parentCategory ref="system:ALT_Appearance_KDE" />
+    <supportedOn ref="system:SUPPORTED_AltP10" />
+      <elements>
+        <text id="kde-screenlocker-wallpaper_setter" valueName="Image"/>
+        <boolean id="kde-screenlocker-wallpaper_blocker" key="Software\BaseALT\Policies\KDELocks" valueName="kscreenlockerrc.Greeter)(Wallpaper)(org.kde.image)(General.Image" >
+          <trueValue>
+            <decimal value="1" />
+          </trueValue>
+          <falseValue>
+            <decimal value="0" />
+          </falseValue>
+          </boolean>
+      </elements>
+    </policy>
   <policy name="kde-plasma-update" class="User" displayName="$(string.kde-plasma-update)"
     explainText="$(string.kde-plasma-update_help)"
     key="Software\BaseALT\Policies\KDE\Plasma"
